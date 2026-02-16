@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartline Systems | Electronic Manufacturing Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        .nav-link-active {
+            color: #b91c1c !important;
+            border-bottom: 2px solid #b91c1c;
+            font-weight: 700;
+        }
+
+        .brand-logo { height: 60px; width: auto; object-fit: contain; }
+
+        /* Hero Background */
+        .hero-bg {
+            background: linear-gradient(rgba(112, 31, 31, 0.65), rgba(0, 0, 0, 0.65)), 
+                        url('https://lh3.googleusercontent.com/p/AF1QipPRZP0hMQWkTxlpkEGOl2EArYiQhbRMijzjq5GM=s1360-w1360-h1020-rw');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white sticky top-0 left-0 right-0 z-50 shadow-md">
+        <div class="container mx-auto px-2 py-1 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="smartline.png" alt="Smartline Systems Logo" class="brand-logo">
+                <div class="hidden lg:block text-left">
+                    <span class="block text-xl font-extrabold text-red-700 leading-none uppercase"></span>
+                    <span class="block text-[10px] font-bold text-blue-900 uppercase tracking-widest mt-1"></span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-8 text-gray-700 font-bold uppercase text-sm">
+                <a href="index.html" class="hover:text-red-700 transition-colors nav-link">Home</a>
+                <a href="about.html" class="hover:text-red-700 transition-colors nav-link">About Us</a>
+                
+                <div class="relative group py-4">
+                    <button class="flex items-center hover:text-red-700 transition-colors uppercase">
+                        Products & Services
+                        <svg class="w-4 h-4 ml-1 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    
+                    <div class="absolute left-1/2 -translate-x-1/2 top-full w-[650px] bg-white shadow-2xl rounded-b-xl border-t-4 border-red-700 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-[100] p-8">
+                        <div class="grid grid-cols-2 gap-10 text-left normal-case tracking-normal">
+                            <div>
+                                <h3 class="text-blue-900 font-black text-sm uppercase mb-4 border-b pb-2">PCB Assembly (PCBA)</h3>
+                                <ul class="space-y-3 text-gray-600 font-medium text-sm">
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Pcb Prototype Assembly</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Wave Soldering Smartline Systems</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Electronic Manufacturing Services</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Electronic Assembly</a></li>
+                                </ul>
+                                <h3 class="text-blue-900 font-black text-sm uppercase mt-8 mb-4 border-b pb-2">PCB Soldering Service</h3>
+                                <ul class="space-y-3 text-gray-600 font-medium text-sm">
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">PCB Prototype Services</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">PCB Wave Soldering Services</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">PCB</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-blue-900 font-black text-sm uppercase mb-4 border-b pb-2">SMD Soldering</h3>
+                                <ul class="space-y-3 text-gray-600 font-medium text-sm">
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Smd Soldering Services</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">PCB Assembly</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="contact.html" class="hover:text-red-700 transition-colors nav-link">Contact</a>
+            </nav>
+
+            <a href="contact.html" class="hidden md:inline-block bg-red-700 text-white font-bold px-6 py-2 rounded shadow-md hover:bg-red-800 transition-all uppercase text-sm">
+                ENQUIRY
+            </a>
+
+            <button id="mobile-menu-button" class="md:hidden text-gray-900">
+                <svg id="menu-icon" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 bg-white border-t">
+            <a href="index.html" class="block py-3 font-bold border-b nav-link">Home</a>
+            <a href="about.html" class="block py-3 font-bold border-b nav-link">About Us</a>
+            <a href="services.html" class="block py-3 font-bold border-b nav-link">Services</a>
+            <a href="contact.html" class="block py-3 font-bold nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-bg h-[600px] flex items-center justify-center text-center text-white px-6">
+            <div class="max-w-4xl">
+                <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight uppercase tracking-tighter">
+                    Precision Electronics  <span class="text-red-500">Manufacturing Partner</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 font-medium">Precision electronic manufacturing services since 2003.</p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="contact.html" class="bg-red-700 px-10 py-3 font-bold rounded shadow-lg hover:bg-red-800 transition-all uppercase tracking-widest">
+                        ENQUIRY
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-gray-50 overflow-hidden">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-blue-900 font-black uppercase tracking-[0.2em] text-sm mb-4">OUR APPROACH</h2>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4 tracking-tight">Customer-centric PCBs that prioritize precision, quality, and sustainability.</h3>
+                    <p class="text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                       We are a leading Electronics Manufacturing Services (EMS) provider delivering high-quality PCB assembly and complete product manufacturing solutions. From prototype to mass production, we help transform your ideas into reliable, market-ready electronic products.
+With advanced manufacturing capabilities, strict quality control, and strong supply chain management, we ensure cost-effective and on-time delivery for every project.
+
+                    </p>
+                </div>
+
+                <div class="relative">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl mb-10">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPSCFqagFJTH9U7xgQUT6IzJdW5GpYtWk7NoJNZ=s1360-w1360-h1020-rw" alt="PCB Manufacturing" class="w-full h-[300px] md:h-[500px] object-cover">
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 -mt-16 md:-mt-24 px-4 relative z-10">
+                        <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-blue-900 flex flex-col items-center">
+                            <svg class="w-8 h-8 text-blue-900 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                            <p class="text-[10px] md:text-xs font-bold text-blue-900 uppercase"> Prototype to Production</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-blue-900 flex flex-col items-center">
+                            <svg class="w-8 h-8 text-blue-900 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h.01M10 14h.01M10 10h.01M14 14h.01M12 21a9 9 0 100-18 9 9 0 000 18z"></path></svg>
+                            <p class="text-[10px] md:text-xs font-bold text-blue-900 uppercase">Advanced SMT & THT Assembly</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-blue-900 flex flex-col items-center">
+                            <svg class="w-8 h-8 text-blue-900 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+                            <p class="text-[10px] md:text-xs font-bold text-blue-900 uppercase">ISO-Compliant Quality Systems</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-blue-900 flex flex-col items-center">
+                            <svg class="w-8 h-8 text-blue-900 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <p class="text-[10px] md:text-xs font-bold text-blue-900 uppercase">Fast Turnaround & Competitive Pricing</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-blue-900 flex flex-col items-center">
+                            <svg class="w-8 h-8 text-blue-900 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <p class="text-[10px] md:text-xs font-bold text-blue-900 uppercase">Timely Deliveries</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-blue-900 flex flex-col items-center">
+                            <svg class="w-8 h-8 text-blue-900 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                            <p class="text-[10px] md:text-xs font-bold text-blue-900 uppercase">Continuous Improvement</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-2">Company Profile</h2>
+                <h3 class="text-3xl md:text-4xl font-black text-gray-900 mb-8 border-b-4 border-red-700 inline-block pb-2">About Smartline Systems</h3>
+                <p class="max-w-3xl mx-auto text-gray-600 text-lg leading-relaxed mb-10">
+                    "Established in 2003, SMARTLINE Systems is a trusted provider of Electronic Manufacturing Services (EMS), delivering high-quality, cost-effective solutions to customers across India. Over the past two decades, we have built strong expertise serving diverse industries including Instrumentation, Level Control, Telecommunications, Machine Manufacturing, Industrial Automation, High-End Consumer Electronics and Lighting. Our facility is equipped with advanced Surface Mount Technology (SMT) systems and supporting equipment capable of handling both active and passive components with precision. Backed by a highly trained and experienced team, we ensure consistent quality, reliability and on-time delivery for every project."
+                </p>
+                <a href="about.html" class="text-red-700 font-bold uppercase text-sm border-b-2 border-red-700 pb-1 hover:text-red-800 transition-colors">Read More About Us &rarr;</a>
+            </div>
+        </section>
+    </main>
+    <style>
+    /* The container that hides the overflow */
+    .marquee-container {
+        overflow: hidden;
+        white-space: nowrap;
+        position: relative;
+        background: #ffffff; /* Matches your site bg */
+        padding: 40px 0;
+        border-top: 1px solid #e5e7eb;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    /* The moving track */
+    .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: scroll-left 40s linear infinite;
+    }
+
+    /* Pause animation on hover for better UX */
+    .marquee-container:hover .marquee-track {
+        animation-play-state: paused;
+    }
+
+    /* The Animation */
+    @keyframes scroll-left {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+    /* Styling for individual images */
+    .marquee-image {
+        height: 180px;
+        width: 280px;
+        object-fit: cover;
+        border-radius: 12px;
+        margin: 0 16px;
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .marquee-image:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+</style>
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        
+        <!-- Heading -->
+        <div class="text-center mb-10">
+            <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-2">
+                Industries We Serve
+            </h2>
+            <div class="w-12 h-1 bg-red-700 mx-auto"></div>
+        </div>
+
+        <!-- Industries Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto text-center">
+            
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <p class="font-semibold text-gray-800">Industrial Automation</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <p class="font-semibold text-gray-800">Consumer Electronics</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <p class="font-semibold text-gray-800">Automotive Electronics</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <p class="font-semibold text-gray-800">Telecommunications</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <p class="font-semibold text-gray-800">Medical Devices</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition">
+                <p class="font-semibold text-gray-800">LED & Lighting</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-lg shadow hover:shadow-md transition col-span-2 md:col-span-2">
+                <p class="font-semibold text-gray-800">IoT & Smart Devices</p>
+            </div>
+
+        </div>
+
+        <!-- Commitment Section -->
+        <div class="mt-12 text-center">
+            <div class="inline-block bg-white px-8 py-6 rounded-lg shadow border-t-4 border-red-700">
+                <h3 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-3">
+                    Our Commitment
+                </h3>
+                <p class="text-gray-700 text-lg font-medium">
+                    Quality, Transparency, and Long-Term Partnerships.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="marquee-container">
+    <div class="text-center mb-8">
+        <h2 class="text-blue-900 font-bold uppercase tracking-widest text-xs mb-2">Our Facility & Expertise</h2>
+        <div class="w-12 h-1 bg-red-700 mx-auto"></div>
+    </div>
+
+    <div class="marquee-track">
+        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="PCB Assembly">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="Soldering Station">
+        <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="Electronics Testing">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipN4dVFPH_VHHg7lWi-rLdSNcC_7NbWbn72AoNMT=s1360-w1360-h1020-rw" class="marquee-image" alt="SMT Component">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="Microchip Detail">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="Industrial Tech">
+
+        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="PCB Assembly">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="Soldering Station">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipP7ZJwOQGJh8VqkIl8EPW4j2XnkCdf047Mwc1ar=s1360-w1360-h1020-rw" class="marquee-image" alt="Electronics Testing">
+        <img src="sk-efgh5678efgh5678efgh5678efgh5678efgh5678" class="marquee-image" alt="SMT Component">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=500" class="marquee-image" alt="Microchip Detail">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipMOiUhAr2dvxfVsBEM4DbyrZT-gt1wGaul7Q2nW=s1360-w1360-h1020-rw" class="marquee-image" alt="Industrial Tech">
+    </div>
+</section>
+    
+
+    <section class="py-24 bg-gray-100">
+    <div class="container mx-auto px-6">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-16">
+            <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-2">
+                Contact Us
+            </h2>
+            <h3 class="text-4xl font-black text-gray-900">
+                Get in Touch With Us
+            </h3>
+            <div class="w-16 h-1 bg-red-700 mx-auto mt-3"></div>
+        </div>
+
+        <!-- Main Grid -->
+        <div class="grid lg:grid-cols-2 gap-14 items-start">
+
+            <!-- LEFT SIDE : MAP -->
+            <div class="bg-white p-5 rounded-2xl shadow-xl">
+                <div class="rounded-xl overflow-hidden">
+                    <iframe 
+                        src="https://www.google.com/maps?q=SMARTLINE+Systems+Plot+No.+RM-99+B-3+Shahunagar+MIDC+Chinchwad+Pune+411019&output=embed"
+                        width="100%" 
+                        height="480"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <p class="mt-4 text-gray-600 text-sm leading-relaxed">
+                    SMARTLINE Systems | Electronic Manufacturing Services <br>
+                    Plot No. RM-99 B-3 Shahunagar, MIDC, <br>
+                    Chinchwad, Pune – 411019, Maharashtra, India
+                   ..................................................................................................
+                </p>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="space-y-8">
+
+                <!-- Compact Contact Info -->
+                <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
+                    <h4 class="text-lg font-bold text-gray-900 mb-4">
+                        Contact Information
+                    </h4>
+
+                    <div class="text-sm text-gray-700 space-y-2">
+                        <p><span class="font-semibold">Phone:</span> +91 9822790563</p>
+                        <p><span class="font-semibold">Email:</span> smartlinesystems@hotmail.com</p>
+                    </div>
+                </div>
+
+                
+<!-- Compact Inquiry Form -->
+<div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
+    <h4 class="text-base font-bold text-gray-900 mb-4">
+        Send Enquiry
+    </h4>
+
+    <form action="#" method="POST" enctype="multipart/form-data" class="space-y-4">
+
+        <input type="text" name="name" placeholder="Full Name" required
+            class="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-700">
+
+        <input type="email" name="email" placeholder="Email Address" required
+            class="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-700">
+
+        <input type="tel" name="phone" placeholder="Phone Number"
+            class="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-700">
+
+        <textarea name="message" rows="3" placeholder="Your Message"
+            class="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-700"></textarea>
+
+        <div>
+            <label class="text-xs text-gray-600">Resume Upload (Optional)</label>
+            <input type="file" name="resume"
+                class="mt-1 w-full text-xs">
+        </div>
+
+        <button type="submit"
+            class="w-full bg-red-700 text-white py-2 text-sm rounded-md font-semibold uppercase tracking-wider hover:bg-red-800 transition">
+            Submit
+        </button>
+
+    </form>
+                </div>
+                 </div>
+             </div>
+
+       </div>
+
+    </div>
+</section>
+
+
+<!-- ========================= -->
+<!-- Compact Footer Section   -->
+<!-- ========================= -->
+<footer class="bg-gray-950 text-gray-400 pt-10 pb-6">
+    <div class="container mx-auto px-6">
+
+        <div class="grid md:grid-cols-3 gap-8 text-xs">
+
+            <!-- Company -->
+            <div>
+                <h4 class="text-white font-semibold uppercase tracking-widest mb-3">
+                    QUALITY POLICY
+                </h4>
+                <p class="leading-relaxed">
+                    We are committed to delivering defect-free products that meet customer requirements and international standards. Continuous improvement and customer satisfaction are at the core of our operations.
+                </p>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h4 class="text-white font-semibold uppercase tracking-widest mb-3">
+                    Contact
+                </h4>
+                <p>+91 9822790563</p>
+                <p>smartlinesystems@hotmail.com</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-white font-semibold uppercase tracking-widest mb-3">
+                    Quick Links
+                </h4>
+                <p><a href="index.html" class="hover:text-red-500 transition">Home</a></p>
+                <p><a href="about.html" class="hover:text-red-500 transition">About Us</a></p>
+                <p><a href="services.html" class="hover:text-red-500 transition">Services</a></p>
+                <p><a href="contact.html" class="hover:text-red-500 transition">Contact</a></p>
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 mt-8 pt-4 text-center text-[10px] tracking-widest text-gray-500">
+            © 2026 SMARTLINE SYSTEMS. ALL RIGHTS RESERVED.
+        </div>
+
+    </div>
+</footer>
+</div>
+</section>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileBtn = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            mobileBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                menuIcon.innerHTML = isHidden 
+                    ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>' 
+                    : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+            });
+
+            const navLinks = document.querySelectorAll('.nav-link');
+            const currentPath = window.location.pathname.split("/").pop() || "index.html";
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPath) {
+                    link.classList.add('nav-link-active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

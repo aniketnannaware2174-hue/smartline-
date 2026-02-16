@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Smartline Systems</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        .nav-link-active {
+            color: #b91c1c !important;
+            border-bottom: 2px solid #b91c1c;
+            font-weight: 700;
+        }
+
+        .brand-logo { height: 50px; width: auto; object-fit: contain; }
+        @media (min-width: 1024px) { .brand-logo { height: 65px; } }
+
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <header class="bg-white/95 backdrop-blur sticky top-0 left-0 right-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 sm:px-6 py-2 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <img src="smartline.png" alt="Smartline Systems Logo" class="brand-logo">
+                <div class="hidden sm:block text-left">
+                    <span class="block text-lg lg:text-xl font-extrabold text-red-700 leading-none uppercase"></span>
+                    <span class="block text-[9px] lg:text-[10px] font-bold text-blue-900 uppercase tracking-widest mt-0.5"></span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center space-x-6 lg:space-x-10 text-gray-700 font-bold uppercase text-xs tracking-wider">
+                <a href="index.html" class="hover:text-red-700 transition-colors nav-link">Home</a>
+                <a href="about.html" class="hover:text-red-700 transition-colors nav-link">About Us</a>
+                
+                <div class="relative group py-4">
+                    <button class="flex items-center hover:text-red-700 transition-colors uppercase">
+                        Products & Services
+                        <svg class="w-4 h-4 ml-1 transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </button>
+                    <div class="absolute left-1/2 -translate-x-1/2 top-full w-[600px] bg-white shadow-2xl rounded-b-xl border-t-4 border-red-700 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-[100] p-8">
+                        <div class="grid grid-cols-2 gap-8 text-left normal-case tracking-normal">
+                            <div>
+                                <h3 class="text-blue-900 font-black text-sm uppercase mb-4 border-b pb-2">Electronics Motherboards</h3>
+                                <ul class="space-y-3 text-gray-600 font-medium text-sm">
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">PCB Prototype Assembly</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Wave Soldering</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">Manufacturing Services</a></li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 class="text-blue-900 font-black text-sm uppercase mb-4 border-b pb-2">SMD Soldering</h3>
+                                <ul class="space-y-3 text-gray-600 font-medium text-sm">
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">SMD Soldering Services</a></li>
+                                    <li><a href="services.html" class="hover:text-red-700 block transition-colors">PCB Assembly</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="contact.html" class="hover:text-red-700 transition-colors nav-link">Contact</a>
+            </nav>
+
+            <a href="contact.html" class="hidden md:inline-block bg-red-700 text-white font-bold px-5 py-2 rounded shadow hover:bg-red-800 transition-all uppercase text-xs tracking-widest">Enquiry</a>
+
+            <button id="mobile-toggle" class="md:hidden p-2 text-gray-900 focus:outline-none">
+                <svg id="menu-icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-20 bg-white overflow-hidden">
+            <div class="container mx-auto px-4 sm:px-6 text-center">
+                <div class="max-w-4xl mx-auto reveal">
+                    <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-2">Company Profile</h2>
+                    <h1 class="text-3xl md:text-5xl font-black text-gray-900 mb-8 border-b-4 border-red-700 inline-block pb-2 uppercase tracking-tighter">About Smartline Systems</h1>
+                    <p class="text-gray-600 text-lg md:text-xl leading-relaxed font-medium">
+                        "Established in 2003, SMARTLINE Systems is a trusted provider of Electronic Manufacturing Services (EMS), delivering high-quality, cost-effective solutions to customers across India. Over the past two decades, we have built strong expertise serving diverse industries including Instrumentation, Level Control, Telecommunications, Machine Manufacturing, Industrial Automation, High-End Consumer Electronics and Lighting. Our facility is equipped with advanced Surface Mount Technology (SMT) systems and supporting equipment capable of handling both active and passive components with precision. Backed by a highly trained and experienced team, we ensure consistent quality, reliability and on-time delivery for every project."
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-16">
+            <h2 class="text-blue-900 font-bold uppercase tracking-widest text-sm mb-3">
+                Our Certifications & Registrations
+            </h2>
+            <h3 class="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+                Certified Quality & Regulatory Compliance
+            </h3>
+            <p class="text-gray-600 max-w-3xl mx-auto">
+                We are committed to maintaining the highest industry standards through certified systems and regulatory compliance.
+            </p>
+            <div class="w-16 h-1 bg-red-700 mx-auto mt-6"></div>
+        </div>
+
+        <!-- Certifications Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- GST -->
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition">
+                <div class="flex items-center space-x-4 mb-5">
+                    <!-- Replace src with official GST logo -->
+                    <img src="C:\Users\pravi\Desktop\Smartline website\gst.png" alt="GST Logo" class="h-12">
+                    <h4 class="text-lg font-bold text-gray-900">GST Registration</h4>
+                </div>
+                <p class="text-sm text-gray-700 mb-3">
+                    Goods and Services Tax (GST) Registered Company
+                </p>
+                <ul class="text-sm text-gray-600 space-y-1">
+                    <li>GSTIN: XXXXXXXX</li>
+                    <li>Compliant with Government of India taxation regulations.</li>
+                </ul>
+            </div>
+
+            <!-- ISO -->
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition">
+                <div class="flex items-center space-x-4 mb-5">
+                    <img src="C:\Users\pravi\Desktop\Smartline website\logo img\msme.jpg" alt="ISO Logo" class="h-12">
+                    <h4 class="text-lg font-bold text-gray-900">ISO 9001:2015</h4>
+                </div>
+                <p class="text-sm text-gray-700 mb-3">
+                    Quality Management System Certification
+                </p>
+                <ul class="text-sm text-gray-600 space-y-1">
+                    <li>Certified by accredited certification body</li>
+                    <li>Ensures consistent product quality and process control.</li>
+                </ul>
+            </div>
+
+            <!-- RoHS -->
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition">
+                <div class="flex items-center space-x-4 mb-5">
+                    <img src="rohs.png" alt="RoHS Logo" class="h-12">
+                    <h4 class="text-lg font-bold text-gray-900">RoHS Compliance</h4>
+                </div>
+                <p class="text-sm text-gray-700 mb-3">
+                    Restriction of Hazardous Substances Compliant
+                </p>
+                <ul class="text-sm text-gray-600 space-y-1">
+                    <li>Environment-friendly manufacturing</li>
+                    <li>Products meet international environmental safety standards.</li>
+                </ul>
+            </div>
+
+            <!-- MSME -->
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition">
+                <div class="flex items-center space-x-4 mb-5">
+                    <img src="msme-logo.png" alt="MSME Logo" class="h-12">
+                    <h4 class="text-lg font-bold text-gray-900">MSME Registration</h4>
+                </div>
+                <p class="text-sm text-gray-700 mb-3">
+                    Registered Micro, Small & Medium Enterprise
+                </p>
+                <ul class="text-sm text-gray-600 space-y-1">
+                    <li>Udyam Registration No: XXXXXXXX</li>
+                    <li>Recognized by Government of India.</li>
+                </ul>
+            </div>
+
+            <!-- ZED -->
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-md border border-gray-200 hover:shadow-lg transition md:col-span-2 lg:col-span-1">
+                <div class="flex items-center space-x-4 mb-5">
+                    <img src="zed-logo.png" alt="ZED Logo" class="h-12">
+                    <h4 class="text-lg font-bold text-gray-900">ZED Certification</h4>
+                </div>
+                <p class="text-sm text-gray-700 mb-3">
+                    Zero Defect Zero Effect Certified Enterprise
+                </p>
+                <ul class="text-sm text-gray-600 space-y-1">
+                    <li>Commitment to high-quality manufacturing</li>
+                    <li>Environmentally responsible production practices.</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+        <section class="py-16 bg-gray-50 border-t border-b">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="reveal bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-900 text-center flex flex-col items-center">
+                        <div class="bg-blue-50 p-4 rounded-full mb-4">
+                            <svg class="w-10 h-10 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                        <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-1">Nature of Business</p>
+                        <p class="text-xl font-bold uppercase text-gray-800">Manufacturer</p>
+                    </div>
+                    <div class="reveal bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-900 text-center flex flex-col items-center" style="transition-delay: 0.1s;">
+                        <div class="bg-blue-50 p-4 rounded-full mb-4">
+                            <svg class="w-10 h-10 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg>
+                        </div>
+                        <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-1">Legal Status of Firm</p>
+                        <p class="text-xl font-bold uppercase text-gray-800">Proprietorship</p>
+                    </div>
+                    <div class="reveal bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-900 text-center flex flex-col items-center" style="transition-delay: 0.2s;">
+                        <div class="bg-blue-50 p-4 rounded-full mb-4">
+                            <svg class="w-10 h-10 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                        </div>
+                        <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-1">Annual Turnover</p>
+                        <p class="text-xl font-bold uppercase text-gray-800">0 - 40 L</p>
+                    </div>
+                    <div class="reveal bg-white p-8 rounded-2xl shadow-lg border-t-4 border-blue-900 text-center flex flex-col items-center" style="transition-delay: 0.3s;">
+                        <div class="bg-blue-50 p-4 rounded-full mb-4">
+                            <svg class="w-10 h-10 text-blue-900" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest mb-1">GST Registration</p>
+                        <p class="text-xl font-bold uppercase text-gray-800">01-09-2017</p>
+                    </div>
+                </div>
+
+                <div class="reveal mt-12 p-6 bg-blue-900 text-white rounded-xl shadow-2xl flex flex-col sm:flex-row items-center justify-between border-l-8 border-red-700">
+                    <div class="flex items-center space-x-3 mb-4 sm:mb-0">
+                        <svg class="w-8 h-8 text-red-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
+                        <span class="font-black text-xs uppercase tracking-widest">Verified GST Number:</span>
+                    </div>
+                    <span class="text-2xl md:text-3xl font-black tracking-tighter">27ADBPT6848D1ZB</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="reveal rounded-3xl overflow-hidden relative shadow-2xl group">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=2000" class="w-full h-[500px] object-cover transition-transform duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gray-900/60 flex items-center justify-center text-center p-6">
+                        <h2 class="text-white text-3xl md:text-5xl lg:text-6xl font-black uppercase tracking-tighter max-w-4xl">Our success is rooted in high production standards</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) { reveals[i].classList.add("active"); }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        window.addEventListener("load", reveal);
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileToggle.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
